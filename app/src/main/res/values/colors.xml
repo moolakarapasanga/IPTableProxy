@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0E1A</color>
+    <color name="bg_elevated">#0E1424</color>
+    <color name="surface">#131A2E</color>
+    <color name="surface_alt">#111629</color>
+    <color name="border">#26304A</color>
+
+    <color name="text">#E6EDF3</color>
+    <color name="muted">#8A93A8</color>
+
+    <color name="cyan">#22D3EE</color>
+    <color name="blue">#3B82F6</color>
+    <color name="violet">#A855F7</color>
+    <color name="magenta">#E11D8F</color>
+
+    <color name="start_a">#22C55E</color>
+    <color name="start_b">#2DD4BF</color>
+    <color name="stop_a">#EF4444</color>
+    <color name="stop_b">#FB7185</color>
+
+    <color name="success">#34D399</color>
+    <color name="danger">#F87171</color>
+    <color name="btn_disabled">#2A3350</color>
+</resources>

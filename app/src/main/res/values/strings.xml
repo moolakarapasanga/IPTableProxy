@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IPTable Proxy</string>
+    <string name="check_root">Check Root</string>
+    <string name="label_ip">Proxy IP address</string>
+    <string name="label_port">Proxy port</string>
+    <string name="hint_ip">192.168.1.3</string>
+    <string name="hint_port">8080</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="footer_note">Requires a rooted device • redirects TCP 80 &amp; 443 via iptables NAT</string>
+</resources>

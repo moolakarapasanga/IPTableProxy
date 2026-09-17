@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/ic_launcher_foreground.xml  —  Concept 3 "Reroute nodes"
+     Cyan device node → hollow junction → magenta proxy node (the reroute),
+     with the original destination node dimmed. All geometry sits inside the
+     66dp adaptive-icon safe zone, so nothing clips on round launchers. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- ===== soft glow halos (low-alpha discs behind the two bright nodes) ===== -->
+    <path
+        android:fillColor="#3322D3EE"
+        android:pathData="M23,54 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 z" />
+    <path
+        android:fillColor="#33E11D8F"
+        android:pathData="M60.5,37 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0 z" />
+
+    <!-- ===== original route (dimmed): junction → bottom-right ===== -->
+    <path
+        android:pathData="M54,54 L72,71"
+        android:strokeColor="#34406A"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- ===== incoming traffic: device node → junction (cyan → blue) ===== -->
+    <path
+        android:pathData="M34,54 L54,54"
+        android:strokeWidth="4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="34" android:startY="54"
+                android:endX="54" android:endY="54">
+                <item android:offset="0" android:color="#FF22D3EE" />
+                <item android:offset="1" android:color="#FF3B82F6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ===== rerouted traffic: junction → proxy node (violet → magenta) ===== -->
+    <path
+        android:pathData="M54,54 L72,37"
+        android:strokeWidth="4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="54" android:startY="54"
+                android:endX="72" android:endY="37">
+                <item android:offset="0" android:color="#FFA855F7" />
+                <item android:offset="1" android:color="#FFE11D8F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ===== junction: small hollow node ===== -->
+    <path
+        android:pathData="M50.5,54 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 z"
+        android:fillColor="#0E1424"
+        android:strokeColor="#E6EDF3"
+        android:strokeWidth="1.5" />
+
+    <!-- ===== device node (cyan → blue) ===== -->
+    <path
+        android:pathData="M26.5,54 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 z"
+        android:strokeColor="#0A0F1C"
+        android:strokeWidth="2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="26.5" android:startY="46.5"
+                android:endX="41.5" android:endY="61.5">
+                <item android:offset="0" android:color="#FF22D3EE" />
+                <item android:offset="1" android:color="#FF3B82F6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ===== proxy node — the reroute destination (violet → magenta) ===== -->
+    <path
+        android:pathData="M64,37 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 z"
+        android:strokeColor="#0A0F1C"
+        android:strokeWidth="2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="64" android:startY="29"
+                android:endX="80" android:endY="45">
+                <item android:offset="0" android:color="#FFA855F7" />
+                <item android:offset="1" android:color="#FFE11D8F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- ===== original destination node (dimmed) ===== -->
+    <path
+        android:pathData="M65.5,71 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0 z"
+        android:fillColor="#415080"
+        android:strokeColor="#0A0F1C"
+        android:strokeWidth="2" />
+</vector>
